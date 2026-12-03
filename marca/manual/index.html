@@ -833,12 +833,12 @@ Fondo. Personas y logotipo en negativo.</p>
 <tbody>
 <tr class="odd">
 <td>Presentaciones</td>
-<td><code>plantillas/presentaciones/</code></td>
+<td><code>plantillas/presentaciones/quarto/</code></td>
 <td>Quarto, Reveal.js y Beamer</td>
 </tr>
 <tr class="even">
 <td>Informe técnico y artículo</td>
-<td><code>plantillas/informe/</code></td>
+<td><code>plantillas/documento/quarto/transferencia/</code></td>
 <td>Quarto a PDF con LuaLaTeX</td>
 </tr>
 <tr class="odd">
@@ -848,17 +848,17 @@ Fondo. Personas y logotipo en negativo.</p>
 </tr>
 <tr class="even">
 <td>Carta con membrete</td>
-<td><code>plantillas/carta/</code></td>
+<td><code>plantillas/carta/latex/</code></td>
 <td>LaTeX</td>
 </tr>
 <tr class="odd">
 <td>Word y PowerPoint</td>
-<td><code>plantillas/office/</code></td>
+<td><code>plantillas/herramientas/office/</code></td>
 <td>Tema <code>.thmx</code>, <code>ROGLE.potx</code> (estilo consultora, con menú de secciones) y plantillas <code>.dotx</code> (preprint, documento de trabajo, margen ancho y carta)</td>
 </tr>
 </tbody>
 </table>
-<p>Estas plantillas cargan los logotipos de la alternativa C directamente. No cambian con <code>brand/adoptar.sh</code>. Las excepciones son las presentaciones y las de Word y PowerPoint (<code>plantillas/office/</code>), que siguen la alternativa vigente. Las de Word y PowerPoint se regeneran con <code>python3 plantillas/office/build_all.py</code> tras ejecutar <code>brand/adoptar.sh</code>. Las marcas de la UPV de las presentaciones, con <code>python3 plantillas/presentaciones/build_logos.py</code>. Los formatos de <code>_extensions/</code> (prácticas, casos docentes, CITYM, presentaciones y apuntes) usan los logotipos vigentes y se actualizan al cambiar de alternativa.</p>
+<p>Estas plantillas cargan los logotipos de la alternativa C directamente. No cambian con <code>brand/adoptar.sh</code>. Las excepciones son las presentaciones y las de Word y PowerPoint (<code>plantillas/herramientas/office/</code>), que siguen la alternativa vigente. Las de Word y PowerPoint se regeneran con <code>python3 plantillas/herramientas/office/build_all.py</code> tras ejecutar <code>brand/adoptar.sh</code>. Las marcas de la UPV de las presentaciones, con <code>python3 plantillas/presentaciones/quarto/build_logos.py</code>. Los formatos de <code>_extensions/</code> (prácticas, casos docentes, CITYM, presentaciones y apuntes) usan los logotipos vigentes y se actualizan al cambiar de alternativa.</p>
 <p>Vídeos de presentación de la marca, en <code>entregables/video/</code>:</p>
 <ul>
 <li><a href="../../descargas/video/rogle-presentacion-marca-C.mp4"><code>rogle-presentacion-marca-C.mp4</code></a>: horizontal, 1920 × 1080, 75 segundos, con música de fondo.</li>
@@ -875,7 +875,7 @@ Fondo. Personas y logotipo en negativo.</p>
 </section>
 <section id="presentaciones" class="level2">
 <h2 class="anchored" data-anchor-id="presentaciones">Presentaciones</h2>
-<p>Reveal.js, Beamer y PowerPoint comparten un diseño de estilo consultora. La plantilla de Quarto (Reveal.js y Beamer) está en <code>plantillas/presentaciones/</code> y la de PowerPoint en <code>plantillas/office/</code>.</p>
+<p>Reveal.js, Beamer y PowerPoint comparten un diseño de estilo consultora. La plantilla de Quarto (Reveal.js y Beamer) está en <code>plantillas/presentaciones/quarto/</code> y la de PowerPoint en <code>plantillas/herramientas/office/</code>.</p>
 <ul>
 <li><strong>Estilo.</strong> Fondo blanco, título de una línea con el encabezado de la subsección o del apartado, menú de seguimiento con las secciones y las subsecciones de la actual, bloque de mensaje clave, línea de fuente y pie con número. La portada, los separadores y el cierre van sobre Oxford Blue.</li>
 <li><strong>Tipografía.</strong> Los títulos van en Palatino negrita y el cuerpo en Palatino. Lo secundario (menú, etiquetas, fuente, pie, número, cabeceras de tabla y leyendas) va en el mismo Palatino.</li>
